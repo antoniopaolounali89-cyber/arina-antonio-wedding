@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Invito Marina & Antonio</title>
+<style>
+  body { margin:0; padding:0; background:#f7f5f0; font-family:'Georgia',serif; text-align:center; }
+  .wrapper { max-width:600px; margin:auto; padding:20px; }
+  .envelope { position:relative; width:100%; max-width:420px; margin:40px auto; cursor:pointer; }
+  .envelope img { width:100%; display:block; }
+  .seal { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:120px; transition:transform 0.6s ease; }
+  .open .seal { transform:translate(-50%,-50%) scale(0); }
+  .invitation { opacity:0; max-height:0; overflow:hidden; transition:all 1.2s ease; background:white; padding:0 20px; border-radius:20px; box-shadow:0 4px 12px rgba(0,0,0,0.15); }
+  .show-invite { opacity:1; max-height:2000px; padding:30px 20px; margin-top:20px; }
+  h1 { font-family:'Georgia', serif; font-size:48px; color:#b4935c; margin-bottom:5px; }
+  .sub { font-size:18px; color:#555; margin-bottom:20px; }
+  .box { background:white; padding:15px; border-radius:15px; margin:20px 0; border:1px solid #eee; }
+  .btn { display:block; margin:12px auto; padding:12px 20px; border-radius:12px; background:#b4935c; color:white; text-decoration:none; font-size:18px; width:80%; max-width:280px; }
+  .flowers { width:85%; margin:10px auto; }
+</style>
+</head>
+<body>
+
+<div class="wrapper">
+  <div class="envelope" onclick="openInvite()" id="envelope">
+    <img src="https://i.imgur.com/EqEIVb7.png" alt="busta" />
+    <img class="seal" src="https://i.imgur.com/0l0r8sV.png" alt="sigillo" />
+  </div>
+
+  <div id="invitation" class="invitation">
+    <img src="https://i.imgur.com/8DhtyXd.png" class="flowers" />
+    <h1>Marina & Antonio</h1>
+    <div class="sub">Siamo felici di invitarvi al nostro matrimonio</div>
+
+    <div class="box">
+      <p><strong>12 Settembre 2026 • Ore 16:00</strong><br/>Chiesa di Bosa Marina</p>
+      <p><strong>Ricevimento</strong><br/>Galeone Bosa Marina</p>
+    </div>
+
+    <a class="btn" href="https://wa.me/393450539975">Contatta Marina</a>
+    <a class="btn" href="https://wa.me/393497215283">Contatta Antonio</a>
+    <a class="btn" href="https://wa.me/393450539975?text=Confermo+la+mia+partecipazione">Conferma partecipazione</a>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Galeone+Bosa+Marina">Apri posizione ricevimento</a>
+  </div>
+</div>
+
+<script>
+function openInvite() {
+  document.getElementById('envelope').classList.add('open');
+  document.getElementById('invitation').classList.add('show-invite');
+}
+</script>
+
+</body>
+</html>
